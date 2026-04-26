@@ -74,7 +74,7 @@ const About = () => (
             <motion.a
               whileHover={{ scale: 1.04, boxShadow: "0 0 20px rgba(124,58,237,0.3)" }}
               whileTap={{ scale: 0.97 }}
-              href="https://drive.google.com/file/d/1D2zMczpRA6wRBWD6UOePLEzMPrLUBeWV/view?usp=sharing/Robert_Byron_Hao_Resume_2026.pdf"
+              href="/Robert_Byron_Hao_Resume_2026.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="no-underline px-[22px] py-2.5 rounded-lg bg-[#7c3aed] text-white text-[13px] font-bold"
